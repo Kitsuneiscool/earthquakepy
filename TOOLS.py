@@ -15,7 +15,7 @@ except ImportError:
 
 class EarthquakeTool:
     def __init__(self):
-        self.version = "v3.2 專業增強版"
+        self.version = "v1.0 測試版"
         self.last_update = "2026-02-17 23:15"
         self.options = [
             ("C: 轉換 JSON 為 CSV 格式 (自定義匯出路徑)", self.convert_to_csv),
@@ -39,7 +39,7 @@ class EarthquakeTool:
  |_______|   \______/ |______/ 
                                
       地震數據採集分析系統
-      版本：v3.2 專業增強版
+      版本：v1.0 測試版
         """
         print("\033[1;36m" + title + "\033[0m")
 
@@ -208,4 +208,5 @@ class EarthquakeTool:
 
 if __name__ == "__main__":
     tool = EarthquakeTool()
+
     tool.run()
